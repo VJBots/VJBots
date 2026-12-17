@@ -15,9 +15,9 @@
 ## 🌐 Follow Me On
 
 <p align="center">
-  <a href="https://instagram.com/tech.vj"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://telegram.me/VJ_Bots"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://youtube.com/@Tech_VJ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://instagram.com/tech.vj"><img width="31%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:833ab4,100:fd1d1d&height=260&text=Instagram&fontSize=135&fontColor=ffffff&fontAlignY=54" alt="Instagram" /></a>
+<a href="https://telegram.me/VJ_Bots"><img width="31%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0088cc,100:00c6ff&height=260&text=Telegram&fontSize=135&fontColor=ffffff&fontAlignY=54" alt="Telegram" /></a>
+<a href="https://youtube.com/@Tech_VJ"><img width="31%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:ff0000,100:8b0000&height=260&text=YouTube&fontSize=135&fontColor=ffffff&fontAlignY=54" alt="YouTube" /></a>
 </p>
 
 ## 🛠️ Tech Stack
@@ -36,21 +36,20 @@
 
 <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VJBots&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" alt="Top languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=VJBots&theme=tokyo-night&hide_border=true&area=true&radius=15" alt="Activity graph" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VJBots&theme=tokyonight" alt="Contribution graph" />
 
 </div>
 
 ## 🎥 Subscribe to My YouTube Channel
 
 <p align="center">
-  <a href="https://www.youtube.com/@Tech_VJ"><img src="https://img.shields.io/badge/Tech_VJ-Watch_Now-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tech VJ on YouTube" /></a>
-  <a href="https://www.youtube.com/@Tech_VJ?sub_confirmation=1"><img src="https://img.shields.io/youtube/channel/subscribers/UCEWm-JSe1r-2LfHJkIhtbJQ?style=for-the-badge&logo=youtube&label=Subscribers&color=FF0000" alt="Subscribers" /></a>
+<a href="https://www.youtube.com/@Tech_VJ?sub_confirmation=1"><img width="31%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:ff0000,100:ff5f6d&height=260&text=Subscribe&fontSize=135&fontColor=ffffff&fontAlignY=54" alt="Subscribe" /></a>
 </p>
 
 ## 📬 Contact Me
 
 <p align="center">
-  <a href="https://telegram.me/Kingvj01"><img src="https://img.shields.io/badge/Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
+<a href="https://telegram.me/Kingvj01"><img width="31%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:00c6ff,100:0072ff&height=260&text=Message&fontSize=135&fontColor=ffffff&fontAlignY=54" alt="Message" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:203a43,100:0f2027&height=130&section=footer" alt="" />
