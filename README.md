@@ -1,40 +1,56 @@
-  <a href="https://github.com/VJBots/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Tech+VJ&font=Fira%20SemiBold&center=true&width=480&height=45&color=fff68f&vCenter=true&pause=1000&size=40" /></a>
-</p>
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Welcome+To+My+GitHub+Profile;My+Name+Is+Vijay+Anand;I+Am+Nothing;Currently+Learning+Nothing;Thank+You!)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c6ff&height=230&section=header&text=Tech%20VJ&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Vijay%20Anand&descSize=20&descAlignY=57" alt="Tech VJ" />
 
-## Follow Me On
-
-</p>
-<p align="center">
-<a href="https://instagram.com/tech.vj"><img alt="replit" src="https://img.shields.io/badge/-Instagram-orange?style=for-the-badge&logo=instagram&logoColor=white"/></a> <a href="https://telegram.me/VJ_Bots"><img alt="replit" src="https://img.shields.io/badge/-Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://youtube.com/@Tech_VJ"><img alt="replit" src="https://img.shields.io/badge/-youtube-red?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&height=50&lines=Welcome+To+My+GitHub+Profile;My+Name+Is+Vijay+Anand;I+Am+Nothing;Currently+Learning+Nothing;Thank+You!" alt="Typing animation" />
 
 <br>
-<br>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=VJBots&color=yellow" alt="watching_count" />
-</p>
 
-## GitHub 
+<img src="https://komarev.com/ghpvc/?username=VJBots&color=00c6ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
-[![Stats](https://github-readme-stats.vercel.app/api?username=VJBots&hide=prs&count_public=true&show_icons=true&theme=algolia)](https://github.com/VJBots)
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=VJBots&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi"/>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=VJBots&theme=chartreuse-dark" alt="mystreak"/>
-<a href="https://github.com/VJBots"><img width=550 src="https://github-profile-trophy.vercel.app/?username=VJBots&theme=dracula&no-frame=true&title=Followers,Stars,Commit,Repository,Issues"/></a>
+</div>
 
-## Subscribe YouTube Channel 
+---
 
-<h3 align="center">
-<a href="https://www.youtube.com/@Tech_VJ">
-    &nbsp;<img src="https://img.shields.io/badge/Tech VJ's YT-FF0000?style=flat-square&logo=YouTube" width="200" height="30">&nbsp;
-<a href="https://youtube.com/@Tech_VJ"> <img src="https://img.shields.io/youtube/channel/subscribers/UCEWm-JSe1r-2LfHJkIhtbJQ?V?label=Subscribers&style=for-the-badge&color=FF0000&labelColor=ce463"/>
-</a>
-</p>
-
-## Contact Me 
+## 🌐 Follow Me On
 
 <p align="center">
-<a href="https://telegram.me/Kingvj01"><img alt="replit" src="https://img.shields.io/badge/-Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://instagram.com/tech.vj"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://telegram.me/VJ_Bots"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://youtube.com/@Tech_VJ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,docker,bash,git,github&theme=dark" alt="Tech stack" />
+</p>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/VJBots"><img width="95%" src="https://github-readme-stats.vercel.app/api?username=VJBots&hide=prs&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub stats" /></a>
+
+<img width="95%" src="https://streak-stats.demolab.com/?user=VJBots&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub streak" />
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VJBots&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" alt="Top languages" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=VJBots&theme=tokyo-night&hide_border=true&area=true&radius=15" alt="Activity graph" />
+
+</div>
+
+## 🎥 Subscribe to My YouTube Channel
+
+<p align="center">
+  <a href="https://www.youtube.com/@Tech_VJ"><img src="https://img.shields.io/badge/Tech_VJ-Watch_Now-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tech VJ on YouTube" /></a>
+  <a href="https://www.youtube.com/@Tech_VJ?sub_confirmation=1"><img src="https://img.shields.io/youtube/channel/subscribers/UCEWm-JSe1r-2LfHJkIhtbJQ?style=for-the-badge&logo=youtube&label=Subscribers&color=FF0000" alt="Subscribers" /></a>
+</p>
+
+## 📬 Contact Me
+
+<p align="center">
+  <a href="https://telegram.me/Kingvj01"><img src="https://img.shields.io/badge/Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:203a43,100:0f2027&height=130&section=footer" alt="" />
